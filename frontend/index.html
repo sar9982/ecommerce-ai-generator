@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Générateur de fiches produits e-commerce optimisées par IA">
+    <meta name="theme-color" content="#4361ee">
+    <title>E-com AI Generator - Fiches Produits Optimisées</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- HEADER -->
+        <header>
+            <h1>🚀 Générateur E-commerce IA</h1>
+            <p>Transformez vos fiches produits brutes en données structurées et optimisées pour le SEO</p>
+            <button id="theme-toggle" title="Basculer le thème" aria-label="Toggle theme">🌙</button>
+        </header>
+
+        <!-- MAIN CONTENT -->
+        <main>
+            <!-- INPUT SECTION -->
+            <section class="input-section">
+                <div class="card">
+                    <h3>📝 Saisie des Données</h3>
+                    
+                    <!-- Textarea for product text -->
+                    <textarea 
+                        id="product-text" 
+                        placeholder="Collez ici votre fiche produit brute (texte, spécifications, description...)&#10;&#10;Exemple:&#10;Laptop Dell XPS 13, Intel i7, 16GB RAM, 512GB SSD, écran 13.4 FHD..."
+                        aria-label="Product description text"
+                    ></textarea>
+                    
+                    <!-- Character counter -->
+                    <div class="char-counter">
+                        <span id="char-count">0</span> caractères
+                    </div>
+                    
+                    <!-- Drop Zone for image upload -->
+                    <div id="drop-zone" class="drop-zone" role="button" tabindex="0" aria-label="Upload product image">
+                        <span class="drop-zone__prompt">📸 Glissez une image ici ou cliquez pour uploader</span>
+                        <input type="file" name="product-image" class="drop-zone__input" id="product-image" accept="image/*" aria-label="Product image file input">
+                    </div>
+
+                    <!-- File info -->
+                    <div class="file-info hidden" id="file-info">
+                        <span class="file-size"></span>
+                    </div>
+
+                    <!-- Button Group -->
+                    <div class="button-group">
+                        <button id="analyze-btn" class="primary-btn" aria-label="Analyze product">
+                            ✨ Analyser le Produit
+                        </button>
+                        <button id="reset-btn" class="secondary-btn" aria-label="Reset form">
+                            🔄 Réinitialiser
+                        </button>
+                    </div>
+
+                    <!-- Keyboard shortcuts hint -->
+                    <div class="shortcuts-hint">
+                        <small>💡 Raccourcis: <kbd>Ctrl+Enter</kbd> pour analyser, <kbd>Esc</kbd> pour réinitialiser</small>
+                    </div>
+                </div>
+            </section>
+
+            <!-- OUTPUT SECTION -->
+            <section class="output-section">
+                <!-- Result Card -->
+                <div class="card result-card hidden" id="result-card">
+                    <div class="card-header">
+                        <h3>📊 Résultat Structuré (JSON)</h3>
+                        <div class="header-buttons">
+                            <button id="copy-btn" class="secondary-btn icon-btn" title="Copier le JSON" aria-label="Copy JSON result">
+                                📋
+                            </button>
+                            <button id="download-btn" class="secondary-btn" aria-label="Download JSON file">
+                                ⬇️ Télécharger
+                            </button>
+                        </div>
+                    </div>
+                    <pre id="json-output" role="region" aria-label="JSON result output"></pre>
+                </div>
+
+                <!-- Loader -->
+                <div id="loader" class="loader hidden" role="status" aria-live="polite">
+                    <div class="spinner"></div>
+                    <p>⏳ Analyse en cours par l'IA...</p>
+                    <p class="loader-subtext">Cela peut prendre quelques secondes...</p>
+                </div>
+
+                <!-- Error Message -->
+                <div id="error-msg" class="error-box hidden" role="alert" aria-live="assertive"></div>
+
+                <!-- Success Tips -->
+                <div class="tips-card card">
+                    <h4>💡 Conseils pour une meilleure analyse</h4>
+                    <ul>
+                        <li>Fournissez des descriptions détaillées du produit</li>
+                        <li>Incluez les spécifications techniques</li>
+                        <li>Utilisez des images claires et de bonne qualité</li>
+                        <li>Mentionnez le prix, la marque et le modèle</li>
+                    </ul>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <p>Propulsé par Intelligence Artificielle  <span id="api-status" class="status-indicator"></span></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
