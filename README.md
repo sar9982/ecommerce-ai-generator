@@ -1,11 +1,11 @@
-# 🛍 E-commerce AI Data Generator
+#  E-commerce AI Data Generator
 
 Transformez des fiches produits non structurées (texte brut ou images)
 en **JSON structuré prêt pour l'e-commerce** grâce à Ollama et FastAPI.
 
 ------------------------------------------------------------------------
 
-## 🚀 Fonctionnalités
+##  Fonctionnalités
 
 -   Extraction intelligente via llama3.1
 -   Génération JSON optimisée
@@ -16,16 +16,16 @@ en **JSON structuré prêt pour l'e-commerce** grâce à Ollama et FastAPI.
 
 ------------------------------------------------------------------------
 
-## 🏗 Architecture
+##  Architecture
 
 Frontend (HTML/CSS/JS) ↓ FastAPI Backend ↓ Ollama (llama3.1) ↓ JSON
 structuré
 
 ------------------------------------------------------------------------
 
-# ⚙️ Installation Complète
+#  Installation Complète
 
-## 1️⃣ Installer Ollama
+## 1️- Installer Ollama
 
 Télécharger depuis : https://ollama.com
 
@@ -35,20 +35,20 @@ Puis installer le modèle :
 
 ------------------------------------------------------------------------
 
-## 2️⃣ Cloner le projet
+## 2️- Cloner le projet
 
     git clone https://github.com/sar9982/ecommerce-ai-generator.git
     cd ecommerce-ai-generator
 
 ------------------------------------------------------------------------
 
-## 3️⃣ Installer les dépendances
+## 3️- Installer les dépendances
 
     pip install -r requirements.txt
 
 ------------------------------------------------------------------------
 
-## 4️⃣ Installer Tesseract OCR
+## 4️-Installer Tesseract OCR
 
 ### Windows
 
@@ -65,7 +65,7 @@ d'environnement.
 
 ------------------------------------------------------------------------
 
-# ▶ Lancer l'application
+# Lancer l'application
 
 ## Windows (PowerShell)
 
@@ -85,7 +85,7 @@ dans votre navigateur.
 
 ------------------------------------------------------------------------
 
-# ⚡ Optimisation des performances
+#  Optimisation des performances
 
 -   Premier appel plus lent (chargement du modèle en RAM)
 -   Utiliser un GPU Nvidia ou Apple Silicon pour accélération
@@ -93,7 +93,7 @@ dans votre navigateur.
 
 ------------------------------------------------------------------------
 
-# 📦 Exemple de sortie JSON
+#  Exemple de sortie JSON
 
 { "name": "Chaussures Running Nike", "brand": "Nike", "price": 89.99,
 "currency": "EUR", "category": "Sport", "description": "Chaussures
@@ -101,7 +101,7 @@ légères adaptées au running." }
 
 ------------------------------------------------------------------------
 
-# 🔮 Améliorations futures
+#  Améliorations futures
 
 -   Export direct vers Shopify
 -   Validation automatique des champs
